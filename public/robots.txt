@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /reset-password
+Disallow: /unsubscribe
+Disallow: /aftersales/boeken
+Disallow: /claim/chat
+Disallow: /claim/chat-uitnodiging
+Disallow: /chat-afspraak-uitnodiging
+
+Sitemap: https://example.com/sitemap.xml

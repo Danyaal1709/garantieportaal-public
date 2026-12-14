@@ -1,0 +1,1 @@
+UPDATE storage.buckets SET allowed_mime_types = ARRAY['image/jpeg','image/jpg','image/png','image/webp','video/mp4','video/quicktime','video/x-msvideo','application/pdf','application/vnd.openxmlformats-officedocument.wordprocessingml.document'] WHERE id='claim-attachments';

@@ -1,0 +1,1 @@
+ALTER TABLE public.claims ADD COLUMN phone_number text;
